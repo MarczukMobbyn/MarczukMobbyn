@@ -15,6 +15,12 @@ Welcome to my GitHub profile! Below you will find a categorized list of my proje
 
 ---
 
+## DevOps
+
+* [VProfile Automated](https://github.com/MarczukMobbyn/VProfileAutomated) — A tutorial-based DevOps lab exploring a five-VM environment with Vagrant, VirtualBox, and Bash provisioning scripts for Nginx, Tomcat, MariaDB, Memcached, and RabbitMQ. Reproduced from [hkhcoder/vprofile-project](https://github.com/hkhcoder/vprofile-project) and accompanying tutorial materials as part of my DevOps learning. The application code and infrastructure scripts were provided by the tutorial author.
+
+---
+
 ## 🚀 Personal Projects
 
 * 🎮 [No Snake Maze](https://github.com/MarczukMobbyn/No-Snake-Maze.git) - A retro-style horror game featuring procedural maze generation, NavMesh-driven AI, and immersive spatial audio.
