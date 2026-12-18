@@ -23,6 +23,12 @@ Welcome to my GitHub profile! Below you will find a categorized list of my proje
 
 ## 🚀 Personal Projects
 
+### Java
+
+* [CareerFit](https://github.com/MarczukMobbyn/careerfit) - A Spring Boot and Angular app that compares a CV with a job posting. Gemini identifies requirements and supporting quotes. Java verifies the quotes and calculates a weighted match score. PostgreSQL stores reports for later review.
+
+### Games
+
 * 🎮 [No Snake Maze](https://github.com/MarczukMobbyn/No-Snake-Maze.git) - A retro-style horror game featuring procedural maze generation, NavMesh-driven AI, and immersive spatial audio.
 * 🔫 [Great Shooter](https://github.com/MarczukMobbyn/Great-Shooter.git) - An action-focused FPS featuring multiple distinct weapons, classic ammo collection, and dynamic enemy encounters.
 * 🏃‍♂️ [Royal Run](https://github.com/MarczukMobbyn/Royal-Run.git) - A 3D endless runner featuring dynamic track generation and continuous obstacle avoidance in Unity.
